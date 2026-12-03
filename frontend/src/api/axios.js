@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://rtu-placement-portal.onrender.com/api',
+  baseURL: 'https://rtu-placement-portal.onrender.com/api',
 });
 
 // Request interceptor: localStorage se token nikal kar header mein lagata hai
